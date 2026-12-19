@@ -1,0 +1,83 @@
+# eptr2 (Rust)
+
+A Rust client for the [EPİAŞ Transparency Platform](https://seffaflik.epias.com.tr/): Turkish
+electricity and natural gas market data (prices, consumption, generation, day-ahead, intraday and
+balancing markets, bilateral contracts, natural gas).
+
+It is the Rust sister of the [eptr2 Python library](https://github.com/Tideseed/eptr2): the same
+236 calls, call keys and parameter names, built from the same machine-readable schema. Every
+call's request is checked against what eptr2 (Python) sends.
+
+> **Early version (0.1).** The API may change before 1.0.
+
+## Install
+
+```bash
+cargo add eptr2
+```
+
+## Credentials
+
+Register for a Transparency Platform account at
+<https://kayit.epias.com.tr/epias-transparency-platform-registration-form>, then set
+`EPTR_USERNAME` (the registration e-mail) and `EPTR_PASSWORD`, or pass them to the builder:
+
+```rust
+let eptr = eptr2::Client::builder()
+    .credentials("you@example.com", "password")
+    .build()?;
+```
+
+## Usage
+
+```rust
+use eptr2::{Client, Params};
+
+let eptr = Client::from_env()?;
+
+// Market clearing price (PTF/MCP), hourly
+for row in eptr.mcp("2024-07-29", "2024-07-29")? {
+    println!("{} {}", row["date"], row["price"]);
+}
+
+// Any call by key, with eptr2's parameter names
+let res = eptr.call("rt-gen", &Params::new()
+    .set("start_date", "2024-07-29")
+    .set("end_date", "2024-07-29")
+    .set("pp_id", 123))?;
+for row in eptr2::items(&res) {
+    println!("{row}");
+}
+```
+
+Responses are `serde_json::Value`, as EPİAŞ sends them; `eptr2::items` gives the records.
+Helpers: `mcp`, `smp`, `rt_cons`, `rt_gen`, `load_plan`.
+
+### Finding calls (no credentials needed)
+
+```rust
+let keys = eptr2::list_calls();              // all 236 call keys
+let found = eptr2::search("dengesizlik");    // English or Turkish
+let mcp = eptr2::describe("ptf").unwrap();   // aliases resolve: ptf -> mcp
+println!("{}: {:?}", mcp.title.en, mcp.required_params);
+```
+
+The Python library's docs list every call with its parameters:
+<https://tideseed.github.io/eptr2/>.
+
+### Checks before sending
+
+Parameters are checked before any request: an unknown parameter (for example a misspelled
+`ppID` that would otherwise widen the query), a missing required parameter, a day not written
+as `YYYY-MM-DD` or a value outside a parameter's allowed values is an error. `Client::request`
+shows the request a call would send, without network.
+
+### Test environment
+
+```rust
+let eptr = eptr2::Client::builder().test_environment(true).build()?;
+```
+
+## License
+
+Apache-2.0. Maintained by [Tideseed](https://github.com/Tideseed).

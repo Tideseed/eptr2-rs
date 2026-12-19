@@ -1,0 +1,32 @@
+# eptr2 (Rust) for AI Agents
+
+Rust client for the EPİAŞ Transparency Platform, sister of the eptr2 Python library
+(<https://github.com/Tideseed/eptr2>). Its AGENTS.md is the reference for the domain (call keys,
+Turkish abbreviations, parameters); this crate uses the same keys and parameter names.
+
+## Layout
+
+- `schema/eptr2_api_schema.json`: the eptr2 schema (format 2.1), embedded with `include_str!`.
+  Single source of truth: calls, parameters, EPİAŞ field names, fixed parameters, body extras.
+- `src/schema.rs`: schema types and discovery (`list_calls`, `search`, `describe`, `resolve`).
+- `src/request.rs`: `Params`, `build_request` (no network): value encoding, defaults, checks.
+- `src/client.rs`: `Client`: login, ticket renewal, sending, helpers.
+- `tests/fixtures/python_bodies.json`: the bodies eptr2 (Python) sends for every call (all
+  parameters, and required only). `tests/python_parity.rs` must stay green.
+
+## Rules
+
+- Do not edit the schema by hand. Refresh it with `scripts/update_schema.sh ../eptr2`, which also
+  regenerates the parity fixture, then `cargo test`.
+- Request behaviour follows eptr2 (Python), with one deliberate difference: unknown parameters and
+  missing required parameters without a default are errors (eptr2 warns, or sends null).
+- Live tests are `#[ignore]` and read `EPTR_USERNAME` / `EPTR_PASSWORD`: `cargo test -- --ignored`.
+- Never commit credentials or tokens. Publishing to crates.io is permanent: maintainers only.
+
+## Checks
+
+```bash
+cargo fmt --check
+cargo clippy --all-targets -- -D warnings
+cargo test
+```

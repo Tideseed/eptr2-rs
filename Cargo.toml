@@ -1,0 +1,21 @@
+[package]
+name = "eptr2"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Client for the EPİAŞ Transparency Platform: Turkish electricity and natural gas market data (prices, consumption, generation, markets), all 236 calls of the eptr2 Python library"
+authors = ["Tideseed"]
+license = "Apache-2.0"
+readme = "README.md"
+homepage = "https://tideseed.github.io/eptr2/"
+repository = "https://github.com/Tideseed/eptr2-rs"
+documentation = "https://docs.rs/eptr2"
+keywords = ["epias", "electricity", "energy", "turkey", "market-data"]
+categories = ["api-bindings", "science"]
+include = ["/src/**", "/schema/eptr2_api_schema.json", "/examples/**", "/README.md", "/LICENSE", "/CHANGELOG.md", "/Cargo.toml"]
+
+[dependencies]
+reqwest = { version = "0.13.5", features = ["blocking", "json", "form"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+thiserror = "2.0.21"

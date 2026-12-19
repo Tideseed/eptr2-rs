@@ -1,0 +1,5849 @@
+{
+ "cases": [
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "anc-pf-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "anc-pf-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "anc-pfk",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "anc-pfk",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "anc-sf-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "anc-sf-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "anc-sfk",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "anc-sfk",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "basin-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "basin-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "bi-euas",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "bi-euas",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "bi-long",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "bi-long",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "bi-short",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "bi-short",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "bpm-down",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "bpm-down",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "bpm-orders",
+   "method": "POST",
+   "params": {
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "bpm-orders",
+   "method": "POST",
+   "params": {
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T00:00:00+03:00",
+    "page": {
+     "number": 1,
+     "size": 24
+    }
+   },
+   "case": "all",
+   "key": "bpm-orders-w-avg",
+   "method": "POST",
+   "params": {
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T00:00:00+03:00",
+    "page": {
+     "number": 1,
+     "size": 24
+    }
+   },
+   "case": "required",
+   "key": "bpm-orders-w-avg",
+   "method": "POST",
+   "params": {
+    "date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "bpm-up",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "bpm-up",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "direction": "TRGR",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "capacity-demand",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "intl_direction": "TRGR",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "direction": "TRGR",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "capacity-demand",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "intl_direction": "TRGR",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "orderType": "UP_REGULATION",
+    "priceType": "MCP",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "congestion-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "order_type": "UP_REGULATION",
+    "price_type": "MCP",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "orderType": "UP_REGULATION",
+    "priceType": "MCP",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "congestion-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "order_type": "UP_REGULATION",
+    "price_type": "MCP",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00",
+    "profileGroupId": 7,
+    "provinceId": 7
+   },
+   "case": "all",
+   "key": "consumer-breakdown",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01",
+    "profile_group_id": 7,
+    "province_id": 7
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "consumer-breakdown",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00",
+    "profileGroupId": 7,
+    "provinceId": 7
+   },
+   "case": "all",
+   "key": "consumption-breakdown",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01",
+    "profile_group_id": 7,
+    "province_id": 7
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "consumption-breakdown",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-block-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-block-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-block-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-block-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-clearing",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-clearing",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-clearing-org-list",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-clearing-org-list",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-diff",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-diff",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-flexible-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-flexible-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-flexible-matching",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-flexible-matching",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-flexible-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-flexible-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "basinName": "abc"
+   },
+   "case": "all",
+   "key": "dam-list",
+   "method": "POST",
+   "params": {
+    "basin_name": "abc"
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dam-list",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "dam-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "dam-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "basinName": "abc",
+    "damName": "abc"
+   },
+   "case": "all",
+   "key": "dams-active-fullness",
+   "method": "POST",
+   "params": {
+    "basin_name": "abc",
+    "dam_name": "abc"
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-active-fullness",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "basinName": "abc",
+    "damName": "abc"
+   },
+   "case": "all",
+   "key": "dams-active-volume",
+   "method": "POST",
+   "params": {
+    "basin_name": "abc",
+    "dam_name": "abc"
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-active-volume",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "basinName": "abc",
+    "damName": "abc"
+   },
+   "case": "all",
+   "key": "dams-daily-level",
+   "method": "POST",
+   "params": {
+    "basin_name": "abc",
+    "dam_name": "abc"
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-daily-level",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "basinName": "abc",
+    "damName": "abc"
+   },
+   "case": "all",
+   "key": "dams-daily-volume",
+   "method": "POST",
+   "params": {
+    "basin_name": "abc",
+    "dam_name": "abc"
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-daily-volume",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "basinName": "abc",
+    "damName": "abc"
+   },
+   "case": "all",
+   "key": "dams-info",
+   "method": "POST",
+   "params": {
+    "basin_name": "abc",
+    "dam_name": "abc"
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-info",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "basinName": "abc",
+    "damName": "abc"
+   },
+   "case": "all",
+   "key": "dams-level-minmax",
+   "method": "POST",
+   "params": {
+    "basin_name": "abc",
+    "dam_name": "abc"
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-level-minmax",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "basinName": "abc",
+    "damName": "abc"
+   },
+   "case": "all",
+   "key": "dams-volume-minmax",
+   "method": "POST",
+   "params": {
+    "basin_name": "abc",
+    "dam_name": "abc"
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-volume-minmax",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "basinName": "abc",
+    "damName": "abc"
+   },
+   "case": "all",
+   "key": "dams-water-energy-provision",
+   "method": "POST",
+   "params": {
+    "basin_name": "abc",
+    "dam_name": "abc"
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-water-energy-provision",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "date-init",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "date-init",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "distribution-region-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "distribution-region-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "provinceId": 7
+   },
+   "case": "all",
+   "key": "district-list",
+   "method": "POST",
+   "params": {
+    "province_id": 7
+   }
+  },
+  {
+   "body": {
+    "provinceId": 7
+   },
+   "case": "required",
+   "key": "district-list",
+   "method": "POST",
+   "params": {
+    "province_id": 7
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T00:00:00+03:00",
+    "region": "abc",
+    "uevcbIds": [
+     "1",
+     "2"
+    ]
+   },
+   "case": "all",
+   "key": "dpp-bulk",
+   "method": "POST",
+   "params": {
+    "date": "2026-01-05",
+    "region": "abc",
+    "uevcb_ids": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T00:00:00+03:00",
+    "region": "abc",
+    "uevcbIds": [
+     "1",
+     "2"
+    ]
+   },
+   "case": "required",
+   "key": "dpp-bulk",
+   "method": "POST",
+   "params": {
+    "date": "2026-01-05",
+    "region": "abc",
+    "uevcb_ids": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "uevcbId": 7
+   },
+   "case": "all",
+   "key": "eak",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "region": "abc",
+    "start_date": "2026-01-05",
+    "uevcb_id": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "eak",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "region": "abc",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "organizationId": 7,
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "eic-w-org-list",
+   "method": "POST",
+   "params": {
+    "org_id": 7,
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "eic-w-org-list",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00",
+    "provinceId": 7,
+    "uevcbName": "abc"
+   },
+   "case": "all",
+   "key": "eic-w-uevcb-list",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01",
+    "province_id": 7,
+    "uevcb_name": "abc"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00",
+    "uevcbName": "abc"
+   },
+   "case": "required",
+   "key": "eic-w-uevcb-list",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01",
+    "uevcb_name": "abc"
+   }
+  },
+  {
+   "body": {
+    "organizationId": 7,
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "eic-x-org-list",
+   "method": "POST",
+   "params": {
+    "org_id": 7,
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "eic-x-org-list",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "electricity-market-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "electricity-market-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "districtName": "abc",
+    "period": "2026-01-01T00:00:00+03:00",
+    "provinceId": 7
+   },
+   "case": "all",
+   "key": "elig-profile-groups",
+   "method": "POST",
+   "params": {
+    "district_name": "abc",
+    "period": "2026-01-01",
+    "province_id": 7
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "elig-profile-groups",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "eligible-consumer-count",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "eligible-consumer-count",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "eligible-consumer-count-detail",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "eligible-consumer-count-detail",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "eligible-consumer-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "eligible-consumer-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "gen-org",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "gen-org",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "gen-uevcb",
+   "method": "POST",
+   "params": {
+    "org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "gen-uevcb",
+   "method": "POST",
+   "params": {
+    "org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "get-distribution-companies",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "get-distribution-companies",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-05T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-contract-list",
+   "method": "POST",
+   "params": {
+    "se_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-05T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-contract-list",
+   "method": "POST",
+   "params": {
+    "se_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-log",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-log",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-mm-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-mm-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-mm-matching",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-mm-matching",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-mm-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-mm-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-ob-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-ob-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "contractId": 7,
+    "endDate": "2026-01-05T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-order-history",
+   "method": "POST",
+   "params": {
+    "idm_contract_id": 7,
+    "se_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "contractId": 7,
+    "endDate": "2026-01-05T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-order-history",
+   "method": "POST",
+   "params": {
+    "idm_contract_id": 7,
+    "se_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-summary",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-summary",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "idm-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "idm-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "imb-org-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "imb-org-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "imb-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "imb-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "imb-qty-g",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "imb_org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "imb-qty-g",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "imb-vol",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "imb-vol",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "interim-mcp",
+   "method": "POST",
+   "params": {
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "interim-mcp",
+   "method": "POST",
+   "params": {
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "interim-mcp-status",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "interim-mcp-status",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "international-line-events",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "international-line-events",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "intl-capacity-demand-direction-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "intl-capacity-demand-direction-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "intl-direction-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "intl-direction-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "iskk",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "iskk",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "uevcbId": 7
+   },
+   "case": "all",
+   "key": "kgup",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "region": "abc",
+    "start_date": "2026-01-05",
+    "uevcb_id": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "kgup",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "region": "abc",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "uevcbId": 7
+   },
+   "case": "all",
+   "key": "kgup-v1",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "region": "abc",
+    "start_date": "2026-01-05",
+    "uevcb_id": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "kgup-v1",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "region": "abc",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "uevcbId": 7
+   },
+   "case": "all",
+   "key": "kudup",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "region": "abc",
+    "start_date": "2026-01-05",
+    "uevcb_id": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "kudup",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "region": "abc",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "lic-pp-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "lic-pp-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "direction": "TRGR",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "line-capacities",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "intl_direction": "TRGR",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "direction": "TRGR",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "line-capacities",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "intl_direction": "TRGR",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "load-plan",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "load-plan",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "distrubutionOrganization": 7
+   },
+   "case": "all",
+   "key": "long-term-demand-forecast",
+   "method": "POST",
+   "params": {
+    "dist_org_id": 7
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "long-term-demand-forecast",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "main-tariff-group-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "main-tariff-group-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "organizationId": 7
+   },
+   "case": "all",
+   "key": "market-participants",
+   "method": "POST",
+   "params": {
+    "org_id": 7
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "market-participants",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "market-participants-organization-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "market-participants-organization-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "mcp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "mcp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "mcp-smp-imb",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "mcp-smp-imb",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "menu",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "menu",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "meter-count",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "meter-count",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "mf-distribution",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "mf-distribution",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "mf-meter-reading-type",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "mf-meter-reading-type",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "distributionId": 7,
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "mf-profile-group",
+   "method": "POST",
+   "params": {
+    "distribution_id": 7,
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "distributionId": 7,
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "mf-profile-group",
+   "method": "POST",
+   "params": {
+    "distribution_id": 7,
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "mesajTipId": 7,
+    "organizationId": 7,
+    "powerPlantId": 7,
+    "regionId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "uevcbId": 7
+   },
+   "case": "all",
+   "key": "mms",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "message_type_id": 7,
+    "org_id": 7,
+    "pp_id": 7,
+    "region_id": 7,
+    "start_date": "2026-01-05",
+    "uevcb_id": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "regionId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "mms",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "region_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "mms-message-type-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "mms-message-type-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "mms-pp-list",
+   "method": "POST",
+   "params": {
+    "org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "mms-pp-list",
+   "method": "POST",
+   "params": {
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "mms-region-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "mms-region-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "powerPlantId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "mms-uevcb-list",
+   "method": "POST",
+   "params": {
+    "pp_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "powerPlantId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "mms-uevcb-list",
+   "method": "POST",
+   "params": {
+    "pp_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "groupId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "monthly-index",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05",
+    "tariff_group_id": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "groupId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "monthly-index",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05",
+    "tariff_group_id": 7
+   }
+  },
+  {
+   "body": {
+    "distributionId": 7,
+    "meterReadingType": "abc",
+    "period": "2026-01-01T00:00:00+03:00",
+    "subscriberProfileGroup": "abc"
+   },
+   "case": "all",
+   "key": "multiple-factor",
+   "method": "POST",
+   "params": {
+    "distribution_id": 7,
+    "mr_type": "abc",
+    "period": "2026-01-01",
+    "subscriber_pg": "abc"
+   }
+  },
+  {
+   "body": {
+    "distributionId": 7,
+    "meterReadingType": "abc",
+    "period": "2026-01-01T00:00:00+03:00",
+    "subscriberProfileGroup": "abc"
+   },
+   "case": "required",
+   "key": "multiple-factor",
+   "method": "POST",
+   "params": {
+    "distribution_id": 7,
+    "mr_type": "abc",
+    "period": "2026-01-01",
+    "subscriber_pg": "abc"
+   }
+  },
+  {
+   "body": {
+    "distributionId": 7,
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "multiple-factor-bulk",
+   "method": "POST",
+   "params": {
+    "distribution_id": 7,
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "distributionId": 7,
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "multiple-factor-bulk",
+   "method": "POST",
+   "params": {
+    "distribution_id": 7,
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-balancing-notifications",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-balancing-notifications",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-balancing-price",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-balancing-price",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-bast",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-bast",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-blue-code-ops",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-blue-code-ops",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-code-four-ops",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-code-four-ops",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-daily-match-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-daily-match-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-daily-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-daily-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-drp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-drp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-gddk",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-gddk",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-green-code-ops",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-green-code-ops",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-grp-match-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-grp-match-qty",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-grp-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-grp-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-imbalance-amount",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-imbalance-amount",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-imbalance-system",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-imbalance-system",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ng-latest-settlement-date",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ng-latest-settlement-date",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-match-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-match-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-orange-code-ops",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-orange-code-ops",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ng-participant-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ng-participant-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "organizationId": 7
+   },
+   "case": "all",
+   "key": "ng-participants",
+   "method": "POST",
+   "params": {
+    "org_id": 7
+   }
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ng-participants",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-physical-realization",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-physical-realization",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-shippers-imbalance-quantity",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-shippers-imbalance-quantity",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-spot-prices",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-spot-prices",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-system-direction",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-system-direction",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-total-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-total-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "pointId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-actual-entry-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "point_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-actual-entry-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "pointId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-actual-exit-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "point_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-actual-exit-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-bilateral-transfer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-bilateral-transfer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "pointType": "INPUT",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-capacity-point",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "point_type": "INPUT",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "pointType": "INPUT",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-capacity-point",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "point_type": "INPUT",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "storageFacilityId": 7
+   },
+   "case": "all",
+   "key": "ng-tr-daily-transmission",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05",
+    "storage_facility_id": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-daily-transmission",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-day-ahead",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-day-ahead",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-day-end",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-day-end",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-entry-nomination",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-entry-nomination",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-exit-nomination",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-exit-nomination",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "pointId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-max-entry-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "point_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-max-entry-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "pointId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-max-exit-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "point_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-max-exit-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "pointId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-reserved-entry-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "point_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-reserved-entry-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "pointId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-reserved-exit-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "point_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-reserved-exit-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-tr-stock-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-tr-stock-amount",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ng-tr-storage-facility-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ng-tr-storage-facility-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-transaction-history",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-transaction-history",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-contract-price-summary",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7,
+    "end_date": "2026-01-06",
+    "is_txn_period": true,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "isTransactionPeriod": true
+   },
+   "case": "required",
+   "key": "ng-vgp-contract-price-summary",
+   "method": "POST",
+   "params": {
+    "is_txn_period": true
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "all",
+   "key": "ng-vgp-contract-price-summary-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "required",
+   "key": "ng-vgp-contract-price-summary-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-contract-price-summary-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-vgp-contract-price-summary-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ng-vgp-delivery-period",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ng-vgp-delivery-period",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ng-vgp-delivery-year",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ng-vgp-delivery-year",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-ggf",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7,
+    "end_date": "2026-01-06",
+    "is_txn_period": true,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "isTransactionPeriod": true
+   },
+   "case": "required",
+   "key": "ng-vgp-ggf",
+   "method": "POST",
+   "params": {
+    "is_txn_period": true
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "all",
+   "key": "ng-vgp-ggf-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "required",
+   "key": "ng-vgp-ggf-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-ggf-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-vgp-ggf-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-matched-quantity",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7,
+    "end_date": "2026-01-06",
+    "is_txn_period": true,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "isTransactionPeriod": true
+   },
+   "case": "required",
+   "key": "ng-vgp-matched-quantity",
+   "method": "POST",
+   "params": {
+    "is_txn_period": true
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "all",
+   "key": "ng-vgp-matched-quantity-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "required",
+   "key": "ng-vgp-matched-quantity-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-matched-quantity-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-vgp-matched-quantity-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-open-positions",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7,
+    "end_date": "2026-01-06",
+    "is_txn_period": true,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "isTransactionPeriod": true
+   },
+   "case": "required",
+   "key": "ng-vgp-open-positions",
+   "method": "POST",
+   "params": {
+    "is_txn_period": true
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "all",
+   "key": "ng-vgp-open-positions-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "required",
+   "key": "ng-vgp-open-positions-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-open-positions-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-vgp-open-positions-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ng-vgp-order-book",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ng-vgp-order-book",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "isTransactionPeriod": true
+   },
+   "case": "all",
+   "key": "ng-vgp-transaction-history",
+   "method": "POST",
+   "params": {
+    "is_txn_period": true
+   }
+  },
+  {
+   "body": {
+    "isTransactionPeriod": true
+   },
+   "case": "required",
+   "key": "ng-vgp-transaction-history",
+   "method": "POST",
+   "params": {
+    "is_txn_period": true
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "all",
+   "key": "ng-vgp-transaction-history-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "required",
+   "key": "ng-vgp-transaction-history-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-transaction-history-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-vgp-transaction-history-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "isTransactionPeriod": true
+   },
+   "case": "all",
+   "key": "ng-vgp-transaction-volumes",
+   "method": "POST",
+   "params": {
+    "is_txn_period": true
+   }
+  },
+  {
+   "body": {
+    "isTransactionPeriod": true
+   },
+   "case": "required",
+   "key": "ng-vgp-transaction-volumes",
+   "method": "POST",
+   "params": {
+    "is_txn_period": true
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "all",
+   "key": "ng-vgp-transaction-volumes-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "deliveryYear": 7,
+    "isTransactionPeriod": false
+   },
+   "case": "required",
+   "key": "ng-vgp-transaction-volumes-period",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "delivery_year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-vgp-transaction-volumes-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "isTransactionPeriod": true,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-vgp-transaction-volumes-se",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-virtual-realization",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-virtual-realization",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-weekly-matched-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-weekly-matched-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-weekly-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-weekly-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-wrp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-wrp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "nominal-capacity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "nominal-capacity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "menuId": 7
+   },
+   "case": "all",
+   "key": "page-settings",
+   "method": "POST",
+   "params": {
+    "menu_id": 7
+   }
+  },
+  {
+   "body": {
+    "menuId": 7
+   },
+   "case": "required",
+   "key": "page-settings",
+   "method": "POST",
+   "params": {
+    "menu_id": 7
+   }
+  },
+  {
+   "body": {
+    "menuId": 7
+   },
+   "case": "all",
+   "key": "page-update-date",
+   "method": "POST",
+   "params": {
+    "menu_id": 7
+   }
+  },
+  {
+   "body": {
+    "menuId": 7
+   },
+   "case": "required",
+   "key": "page-update-date",
+   "method": "POST",
+   "params": {
+    "menu_id": 7
+   }
+  },
+  {
+   "body": {
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "participant-count-based-upon-license-type",
+   "method": "POST",
+   "params": {
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "participant-count-based-upon-license-type",
+   "method": "POST",
+   "params": {
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00",
+    "provinceId": 7
+   },
+   "case": "all",
+   "key": "percentage-consumption-info",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01",
+    "province_id": 7
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00",
+    "provinceId": 7
+   },
+   "case": "required",
+   "key": "percentage-consumption-info",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01",
+    "province_id": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "pi-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "pi-bid",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "pi-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "pi-offer",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "distributionCompanyId": 7,
+    "period": "2026-01-01T00:00:00+03:00",
+    "provinceId": 7
+   },
+   "case": "all",
+   "key": "planned-outages",
+   "method": "POST",
+   "params": {
+    "dist_company_id": 7,
+    "period": "2026-01-01",
+    "province_id": 7
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "planned-outages",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "pp-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "pp-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "pp-list-for-date-range",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "pp-list-for-date-range",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "profile-group-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "profile-group-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "province-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "province-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ra-distribution-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ra-distribution-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "meterReadOrgId": 7,
+    "periodEndDate": "2026-02-01T00:00:00+03:00",
+    "periodStartDate": "2026-01-01T00:00:00+03:00",
+    "subscriberProfileGroup": "abc",
+    "versionEndDate": "2026-02-01T00:00:00+03:00",
+    "versionStartDate": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ra-meter-volumes-period",
+   "method": "POST",
+   "params": {
+    "mr_org_id": 7,
+    "period_end_date": "2026-02-01",
+    "period_start_date": "2026-01-01",
+    "subscriber_pg": "abc",
+    "version_end_date": "2026-02-01",
+    "version_start_date": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "meterReadOrgId": 7,
+    "periodEndDate": "2026-02-01T00:00:00+03:00",
+    "periodStartDate": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ra-meter-volumes-period",
+   "method": "POST",
+   "params": {
+    "mr_org_id": 7,
+    "period_end_date": "2026-02-01",
+    "period_start_date": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "meterReadOrgId": 7,
+    "periodEndDate": "2026-02-01T00:00:00+03:00",
+    "periodStartDate": "2026-01-01T00:00:00+03:00",
+    "subscriberProfileGroup": "abc",
+    "versionEndDate": "2026-02-01T00:00:00+03:00",
+    "versionStartDate": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ra-meter-volumes-version",
+   "method": "POST",
+   "params": {
+    "mr_org_id": 7,
+    "period_end_date": "2026-02-01",
+    "period_start_date": "2026-01-01",
+    "subscriber_pg": "abc",
+    "version_end_date": "2026-02-01",
+    "version_start_date": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "meterReadOrgId": 7,
+    "versionEndDate": "2026-02-01T00:00:00+03:00",
+    "versionStartDate": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ra-meter-volumes-version",
+   "method": "POST",
+   "params": {
+    "mr_org_id": 7,
+    "version_end_date": "2026-02-01",
+    "version_start_date": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "distributionId": 7,
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "subscriberProfileGroupName": "abc"
+   },
+   "case": "all",
+   "key": "ra-meters",
+   "method": "POST",
+   "params": {
+    "distribution_id": 7,
+    "end_date": "2026-01-06",
+    "ra_spg_name": "abc",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "distributionId": 7,
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ra-meters",
+   "method": "POST",
+   "params": {
+    "distribution_id": 7,
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ra-organization-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ra-organization-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ra-spg-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ra-spg-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ra-sum",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ra-sum",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ra-vspg-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ra-vspg-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "region-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "region-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-capacity",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-capacity",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-capacity-old",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-capacity-old",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-income",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-income",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-lic-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-lic-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "year": 7
+   },
+   "case": "all",
+   "key": "ren-participant-list",
+   "method": "POST",
+   "params": {
+    "year": 7
+   }
+  },
+  {
+   "body": {
+    "year": 7
+   },
+   "case": "required",
+   "key": "ren-participant-list",
+   "method": "POST",
+   "params": {
+    "year": 7
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "ren-participant-year-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "ren-participant-year-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-pp-list",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-pp-list",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "powerPlantId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-rt-gen",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "pp_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-rt-gen",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-total-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-total-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-uevm",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-uevm",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-ul-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-ul-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-ul-gen",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-ul-gen",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ren-unit-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ren-unit-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "rt-cons",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "rt-cons",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "powerPlantId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "rt-gen",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "pp_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "rt-gen",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T00:00:00+03:00",
+    "powerPlantIds": [
+     "3"
+    ]
+   },
+   "case": "all",
+   "key": "rt-gen-bulk",
+   "method": "POST",
+   "params": {
+    "date": "2026-01-05",
+    "pp_ids": [
+     3
+    ]
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T00:00:00+03:00",
+    "powerPlantIds": [
+     "3"
+    ]
+   },
+   "case": "required",
+   "key": "rt-gen-bulk",
+   "method": "POST",
+   "params": {
+    "date": "2026-01-05",
+    "pp_ids": [
+     3
+    ]
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "smp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "smp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "smp-dir",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "smp-dir",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "st-uecm",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "st-uecm",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "su-uecm",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "su-uecm",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T13:00:00+03:00"
+   },
+   "case": "all",
+   "key": "supply-demand",
+   "method": "POST",
+   "params": {
+    "date_time": "2026-01-05T13:00:00+03:00"
+   }
+  },
+  {
+   "body": {
+    "date": "2026-01-05T13:00:00+03:00"
+   },
+   "case": "required",
+   "key": "supply-demand",
+   "method": "POST",
+   "params": {
+    "date_time": "2026-01-05T13:00:00+03:00"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "tcat-pre-month-forecast",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "tcat-pre-month-forecast",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "tcat-pre-year-forecast",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "tcat-pre-year-forecast",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "uecm",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "uecm",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "organizationIds": [
+     "4"
+    ],
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "uevcb-list-bulk",
+   "method": "POST",
+   "params": {
+    "org_ids": [
+     4
+    ],
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "organizationIds": [
+     "4"
+    ],
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "uevcb-list-bulk",
+   "method": "POST",
+   "params": {
+    "org_ids": [
+     4
+    ],
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "powerplantId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "uevm",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "pp_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "uevm",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "uevm-pp-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "uevm-pp-list",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {
+    "distributionCompanyId": 7,
+    "period": "2026-01-01T00:00:00+03:00",
+    "provinceId": 7
+   },
+   "case": "all",
+   "key": "unplanned-outages",
+   "method": "POST",
+   "params": {
+    "dist_company_id": 7,
+    "period": "2026-01-01",
+    "province_id": 7
+   }
+  },
+  {
+   "body": {
+    "period": "2026-01-01T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "unplanned-outages",
+   "method": "POST",
+   "params": {
+    "period": "2026-01-01"
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "loadType": "Puant",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "year": 7
+   },
+   "case": "all",
+   "key": "vep-contract-price-summary",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "end_date": "2026-01-06",
+    "load_type": "Puant",
+    "start_date": "2026-01-05",
+    "year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-contract-price-summary",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "vep-delivery-period-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-delivery-period-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "vep-delivery-year-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-delivery-year-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "loadType": "Puant",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "year": 7
+   },
+   "case": "all",
+   "key": "vep-ggf",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "end_date": "2026-01-06",
+    "load_type": "Puant",
+    "start_date": "2026-01-05",
+    "year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-ggf",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "vep-ggf-period",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-ggf-period",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "vep-load-types",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-load-types",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "loadType": "Puant",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "year": 7
+   },
+   "case": "all",
+   "key": "vep-matching-quantity",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "end_date": "2026-01-06",
+    "load_type": "Puant",
+    "start_date": "2026-01-05",
+    "year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-matching-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "loadType": "Puant",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "year": 7
+   },
+   "case": "all",
+   "key": "vep-open-positions",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "end_date": "2026-01-06",
+    "load_type": "Puant",
+    "start_date": "2026-01-05",
+    "year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-open-positions",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "vep-price-summaries",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "vep-price-summaries",
+   "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "loadType": "Puant",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "year": 7
+   },
+   "case": "all",
+   "key": "vep-trade-volume",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "end_date": "2026-01-06",
+    "load_type": "Puant",
+    "start_date": "2026-01-05",
+    "year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "deliveryPeriod": "abc",
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "loadType": "Puant",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "year": 7
+   },
+   "case": "all",
+   "key": "vep-transaction-history",
+   "method": "POST",
+   "params": {
+    "delivery_period": "abc",
+    "end_date": "2026-01-06",
+    "load_type": "Puant",
+    "start_date": "2026-01-05",
+    "year": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-transaction-history",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "vep-transaction-history-periods",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "vep-transaction-history-periods",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "wap",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "wap",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "wind-forecast",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "wind-forecast",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-bilateral-contracts",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-bilateral-contracts",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-expirations",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-expirations",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-issued",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-issued",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-match-price-minmax",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-match-price-minmax",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-match-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-match-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-order-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-order-quantity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-redemptions",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-redemptions",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-wap",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-wap",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "yek-g-withdrawals",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "yek-g-withdrawals",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "zero-balance",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "zero-balance",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  }
+ ],
+ "eptr2_version": "1.4.3.dev2"
+}

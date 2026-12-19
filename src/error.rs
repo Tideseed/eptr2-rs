@@ -1,0 +1,49 @@
+use thiserror::Error;
+
+/// Errors of the eptr2 client.
+#[derive(Debug, Error)]
+pub enum Error {
+    /// The call key is not one of the schema's endpoints or aliases.
+    #[error("unknown call key '{key}'{hint}")]
+    UnknownCall { key: String, hint: String },
+
+    /// A parameter the call does not accept. eptr2 refuses it rather than sending a wider query.
+    #[error("call '{key}' does not accept parameter '{param}'; accepted: {accepted:?}")]
+    UnknownParam {
+        key: String,
+        param: String,
+        accepted: Vec<String>,
+    },
+
+    /// A required parameter without a default was not given.
+    #[error("call '{key}' needs parameter '{param}'")]
+    MissingParam { key: String, param: String },
+
+    /// A parameter value of the wrong type or format.
+    #[error("parameter '{param}': {reason}")]
+    InvalidParam { param: String, reason: String },
+
+    /// Credentials were not given and not found in the environment.
+    #[error(
+        "credentials missing: set EPTR_USERNAME and EPTR_PASSWORD or pass them to ClientBuilder"
+    )]
+    MissingCredentials,
+
+    /// The login service refused the credentials or failed.
+    #[error("login failed with status {status}: {body}")]
+    Login { status: u16, body: String },
+
+    /// The Transparency Platform answered with an error status.
+    #[error("request failed with status {status}: {body}")]
+    Http { status: u16, body: String },
+
+    /// A network or transport error.
+    #[error(transparent)]
+    Transport(#[from] reqwest::Error),
+
+    /// The response was not JSON.
+    #[error("response is not JSON: {0}")]
+    Json(#[from] serde_json::Error),
+}
+
+pub type Result<T> = std::result::Result<T, Error>;
