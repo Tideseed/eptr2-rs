@@ -14,7 +14,6 @@ const TICKET_LIFETIME: Duration = Duration::from_secs(105 * 60);
 /// ... or after this long without a call.
 const TICKET_IDLE: Duration = Duration::from_secs(90 * 60);
 
-#[derive(Debug)]
 struct Ticket {
     tgt: String,
     login_at: Instant,
@@ -28,7 +27,7 @@ impl Ticket {
 }
 
 /// Builds a [`Client`].
-#[derive(Debug, Clone)]
+#[derive(Clone)]
 pub struct ClientBuilder {
     username: Option<String>,
     password: Option<String>,
@@ -145,7 +144,6 @@ impl ClientBuilder {
 /// }
 /// # Ok::<(), eptr2::Error>(())
 /// ```
-#[derive(Debug)]
 pub struct Client {
     username: Option<String>,
     password: Option<String>,
@@ -196,14 +194,12 @@ impl Client {
     }
 
     fn send_once(&self, req: &Request, tgt: &str) -> Result<Value> {
+        // `.json` sets Content-Type: application/json; GET calls go without a body.
         let builder = match req.method {
             Method::Get => self.http.get(&req.url),
             Method::Post => self.http.post(&req.url).json(&req.body),
         };
-        let res = builder
-            .header("TGT", tgt)
-            .header("Content-Type", "application/json")
-            .send()?;
+        let res = builder.header("TGT", tgt).send()?;
         let status = res.status().as_u16();
         let text = res.text()?;
         if status != 200 && status != 201 {
@@ -217,10 +213,11 @@ impl Client {
 
     fn ticket(&self, force: bool) -> Result<String> {
         let mut guard = self.ticket.lock().unwrap();
-        if let Some(t) = guard.as_ref() {
-            if !force && t.fresh() {
-                return Ok(t.tgt.clone());
-            }
+        if let Some(t) = guard.as_ref()
+            && !force
+            && t.fresh()
+        {
+            return Ok(t.tgt.clone());
         }
         let (Some(user), Some(pass)) = (&self.username, &self.password) else {
             return Err(Error::MissingCredentials);
@@ -277,5 +274,33 @@ impl Client {
             .set("end_date", end_date);
         let res = self.call(key, &params)?;
         Ok(crate::items(&res).to_vec())
+    }
+}
+
+// Debug without the password or the ticket, so logging a client does not leak them.
+impl std::fmt::Debug for ClientBuilder {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("ClientBuilder")
+            .field("username", &self.username)
+            .field("password", &self.password.as_ref().map(|_| "<redacted>"))
+            .field("test_environment", &self.test_environment)
+            .field("base_url", &self.base_url)
+            .field("auth_url", &self.auth_url)
+            .field("connect_timeout", &self.connect_timeout)
+            .field("timeout", &self.timeout)
+            .finish()
+    }
+}
+
+impl std::fmt::Debug for Client {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        let logged_in = self.ticket.lock().map(|t| t.is_some()).unwrap_or(false);
+        f.debug_struct("Client")
+            .field("username", &self.username)
+            .field("password", &self.password.as_ref().map(|_| "<redacted>"))
+            .field("base_url", &self.base_url)
+            .field("auth_url", &self.auth_url)
+            .field("logged_in", &logged_in)
+            .finish()
     }
 }

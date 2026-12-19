@@ -51,10 +51,10 @@ pub fn items(response: &Value) -> &[Value] {
     if let Some(Value::Array(a)) = response.get("items") {
         return a;
     }
-    if let Value::Object(m) = response {
-        if let Some(a) = m.values().find_map(Value::as_array) {
-            return a;
-        }
+    if let Value::Object(m) = response
+        && let Some(a) = m.values().find_map(Value::as_array)
+    {
+        return a;
     }
     if let Value::Array(a) = response {
         return a;

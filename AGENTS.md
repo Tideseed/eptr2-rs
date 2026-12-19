@@ -12,14 +12,15 @@ Turkish abbreviations, parameters); this crate uses the same keys and parameter 
 - `src/request.rs`: `Params`, `build_request` (no network): value encoding, defaults, checks.
 - `src/client.rs`: `Client`: login, ticket renewal, sending, helpers.
 - `tests/fixtures/python_bodies.json`: the bodies eptr2 (Python) sends for every call (all
-  parameters, and required only). `tests/python_parity.rs` must stay green.
+  parameters, required only, and required parameters with a default left out). `tests/python_parity.rs` must stay green.
 
 ## Rules
 
 - Do not edit the schema by hand. Refresh it with `scripts/update_schema.sh ../eptr2`, which also
   regenerates the parity fixture, then `cargo test`.
-- Request behaviour follows eptr2 (Python), with one deliberate difference: unknown parameters and
-  missing required parameters without a default are errors (eptr2 warns, or sends null).
+- Request behaviour follows eptr2 (Python), with deliberate differences: unknown parameters are
+  errors (eptr2 warns by default) and a missing required parameter without a default is an error
+  (eptr2 sends null). Values outside a parameter's `enum` are errors in both.
 - Live tests are `#[ignore]` and read `EPTR_USERNAME` / `EPTR_PASSWORD`: `cargo test -- --ignored`.
 - Never commit credentials or tokens. Publishing to crates.io is permanent: maintainers only.
 

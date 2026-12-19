@@ -11,7 +11,8 @@ fn every_call_matches_python() {
     let fixture: Value = serde_json::from_str(include_str!("fixtures/python_bodies.json")).unwrap();
     assert_eq!(fixture["eptr2_version"], eptr2::schema_eptr2_version());
     let cases = fixture["cases"].as_array().unwrap();
-    assert_eq!(cases.len(), 2 * eptr2::list_calls().len());
+    assert!(cases.len() > 2 * eptr2::list_calls().len());
+    assert!(cases.iter().any(|c| c["case"] == "defaults"));
     let mut failures = Vec::new();
     for case in cases {
         let key = case["key"].as_str().unwrap();

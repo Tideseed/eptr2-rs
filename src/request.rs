@@ -136,13 +136,13 @@ pub(crate) fn encode(name: &str, spec: &ParamSpec, value: &Value) -> Result<Valu
                 Value::String(_) | Value::Number(_) => vec![value.clone()],
                 _ => return Err(invalid(name, "expected a list of ids")),
             };
-            if let Some(max) = spec.max_items {
-                if items.len() > max {
-                    return Err(invalid(
-                        name,
-                        format!("at most {max} items, got {}", items.len()),
-                    ));
-                }
+            if let Some(max) = spec.max_items
+                && items.len() > max
+            {
+                return Err(invalid(
+                    name,
+                    format!("at most {max} items, got {}", items.len()),
+                ));
             }
             let strings = items
                 .into_iter()
@@ -159,13 +159,13 @@ pub(crate) fn encode(name: &str, spec: &ParamSpec, value: &Value) -> Result<Valu
             _ => return Err(invalid(name, format!("expected a string, got {value}"))),
         },
     };
-    if let (Some(allowed), Some(s)) = (&spec.allowed, out.as_str()) {
-        if !allowed.iter().any(|a| a == s) {
-            return Err(invalid(
-                name,
-                format!("expected one of {allowed:?}, got '{s}'"),
-            ));
-        }
+    if let (Some(allowed), Some(s)) = (&spec.allowed, out.as_str())
+        && !allowed.iter().any(|a| a == s)
+    {
+        return Err(invalid(
+            name,
+            format!("expected one of {allowed:?}, got '{s}'"),
+        ));
     }
     Ok(out)
 }

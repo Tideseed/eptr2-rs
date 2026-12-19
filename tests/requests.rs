@@ -102,3 +102,13 @@ fn items_finds_records() {
     );
     assert!(eptr2::items(&json!({"x": 0})).is_empty());
 }
+
+#[test]
+fn debug_hides_secrets() {
+    let b = eptr2::Client::builder().credentials("user@example.com", "s3cret-pass");
+    let c = b.clone().build().unwrap();
+    for text in [format!("{b:?}"), format!("{c:?}")] {
+        assert!(!text.contains("s3cret-pass"), "{text}");
+        assert!(text.contains("<redacted>"), "{text}");
+    }
+}

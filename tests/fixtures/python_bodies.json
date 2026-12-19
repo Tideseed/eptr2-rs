@@ -370,6 +370,21 @@
   },
   {
    "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "orderType": "BOTH_REGULATIONS",
+    "priceType": "SMP",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "defaults",
+   "key": "congestion-cost",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
     "period": "2026-01-01T00:00:00+03:00",
     "profileGroupId": 7,
     "provinceId": 7
@@ -976,6 +991,26 @@
   },
   {
    "body": {
+    "date": "2026-01-05T00:00:00+03:00",
+    "region": "TR1",
+    "uevcbIds": [
+     "1",
+     "2"
+    ]
+   },
+   "case": "defaults",
+   "key": "dpp-bulk",
+   "method": "POST",
+   "params": {
+    "date": "2026-01-05",
+    "uevcb_ids": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "body": {
     "endDate": "2026-01-06T00:00:00+03:00",
     "organizationId": 7,
     "region": "abc",
@@ -1005,6 +1040,20 @@
    "params": {
     "end_date": "2026-01-06",
     "region": "abc",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "TR1",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "defaults",
+   "key": "eak",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
     "start_date": "2026-01-05"
    }
   },
@@ -1797,6 +1846,20 @@
   {
    "body": {
     "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "TR1",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "defaults",
+   "key": "kgup",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
     "organizationId": 7,
     "region": "abc",
     "startDate": "2026-01-05T00:00:00+03:00",
@@ -1831,6 +1894,20 @@
   {
    "body": {
     "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "TR1",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "defaults",
+   "key": "kgup-v1",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
     "organizationId": 7,
     "region": "abc",
     "startDate": "2026-01-05T00:00:00+03:00",
@@ -1859,6 +1936,20 @@
    "params": {
     "end_date": "2026-01-06",
     "region": "abc",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "TR1",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "defaults",
+   "key": "kudup",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
     "start_date": "2026-01-05"
    }
   },
@@ -2185,6 +2276,20 @@
    "params": {
     "end_date": "2026-01-06",
     "region_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "regionId": 1,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "defaults",
+   "key": "mms",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
     "start_date": "2026-01-05"
    }
   },

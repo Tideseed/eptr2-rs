@@ -36,7 +36,12 @@ cases = []
 for key, ep in sorted(schema["endpoints"].items()):
     fields = ep["request"]["fields"]
     req = [p for p in ep["required_params"] if p in fields]
-    for label, names in (("all", list(fields)), ("required", req)):
+    # required parameters with a default left out: the client fills the default in
+    no_default = [p for p in req if "default" not in schema["parameters"][p]]
+    variants = [("all", list(fields)), ("required", req)]
+    if no_default != req:
+        variants.append(("defaults", no_default))
+    for label, names in variants:
         params = {n: value(n) for n in names}
         seen.clear()
         with warnings.catch_warnings():

@@ -9,7 +9,8 @@ First version.
   environment; credentials from `EPTR_USERNAME` / `EPTR_PASSWORD` or the builder.
 - `Client::call(key, &Params)` for all 236 calls of eptr2, with eptr2's call keys, aliases and
   parameter names; requests are built from the embedded eptr2 schema (format 2.1, eptr2 1.4.3.dev2)
-  and checked against the bodies eptr2 (Python) sends for every call.
+  and checked against the bodies eptr2 (Python) sends for every call (all parameters, required
+  only, and required defaults left out).
 - Unknown parameters, missing required parameters and malformed values are errors before any
   request is sent.
 - Helpers `mcp`, `smp`, `rt_cons`, `rt_gen`, `load_plan`; `items` for a response's records.
