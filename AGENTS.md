@@ -10,7 +10,9 @@ Turkish abbreviations, parameters); this crate uses the same keys and parameter 
   Single source of truth: calls, parameters, EPİAŞ field names, fixed parameters, body extras.
 - `src/schema.rs`: schema types and discovery (`list_calls`, `search`, `describe`, `resolve`).
 - `src/request.rs`: `Params`, `build_request` (no network): value encoding, defaults, checks.
-- `src/client.rs`: `Client`: login, ticket renewal, sending, helpers.
+- `src/client.rs`: `Client`: login, ticket renewal and optional ticket file, sending (ureq),
+  parallel sending (`call_many`, `call_range`), helpers.
+- `src/range.rs`: splitting date ranges into months or n days (no date library).
 - `tests/fixtures/python_bodies.json`: the bodies eptr2 (Python) sends for every call (all
   parameters, required only, and required parameters with a default left out). `tests/python_parity.rs` must stay green.
 

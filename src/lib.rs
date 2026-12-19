@@ -35,11 +35,13 @@
 
 mod client;
 mod error;
+mod range;
 mod request;
 pub mod schema;
 
 pub use client::{Client, ClientBuilder};
 pub use error::{Error, Result};
+pub use range::{Chunk, split_dates};
 pub use request::{Method, Params, Request, build_request};
 pub use schema::{describe, list_calls, search};
 

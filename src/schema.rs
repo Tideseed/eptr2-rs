@@ -146,30 +146,43 @@ pub fn list_calls() -> Vec<&'static str> {
 }
 
 fn fold(s: &str) -> String {
-    s.to_lowercase()
-        .replace('\u{307}', "")
-        .replace('ı', "i")
-        .replace('ğ', "g")
-        .replace('ü', "u")
-        .replace('ş', "s")
-        .replace('ö', "o")
-        .replace('ç', "c")
+    s.chars()
+        .flat_map(char::to_lowercase)
+        .filter_map(|c| match c {
+            '\u{307}' => None,
+            'ı' => Some('i'),
+            'ğ' => Some('g'),
+            'ü' => Some('u'),
+            'ş' => Some('s'),
+            'ö' => Some('o'),
+            'ç' => Some('c'),
+            c => Some(c),
+        })
+        .collect()
 }
 
 /// Calls whose key, category, title or description (English or Turkish) contain every word of
 /// `query`, case and Turkish letters ignored.
 pub fn search(query: &str) -> Vec<&'static str> {
+    // Each call's searchable text, folded once.
+    static INDEX: OnceLock<Vec<(&'static str, String)>> = OnceLock::new();
+    let index = INDEX.get_or_init(|| {
+        schema()
+            .endpoints
+            .iter()
+            .map(|(key, e)| {
+                let text = format!(
+                    "{key} {} {} {} {} {}",
+                    e.category, e.title.en, e.title.tr, e.desc.en, e.desc.tr
+                );
+                (key.as_str(), fold(&text))
+            })
+            .collect()
+    });
     let words: Vec<String> = query.split_whitespace().map(fold).collect();
-    schema()
-        .endpoints
+    index
         .iter()
-        .filter(|(key, e)| {
-            let text = fold(&format!(
-                "{key} {} {} {} {} {}",
-                e.category, e.title.en, e.title.tr, e.desc.en, e.desc.tr
-            ));
-            words.iter().all(|w| text.contains(w.as_str()))
-        })
-        .map(|(k, _)| k.as_str())
+        .filter(|(_, text)| words.iter().all(|w| text.contains(w.as_str())))
+        .map(|(k, _)| *k)
         .collect()
 }

@@ -4,3 +4,4 @@ Cargo.lock.bak
 .eptr2-tgt
 .eptr2-test-tgt
 .DS_Store
+.eptr2-rs-tgt

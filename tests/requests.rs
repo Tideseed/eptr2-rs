@@ -112,3 +112,70 @@ fn debug_hides_secrets() {
         assert!(text.contains("<redacted>"), "{text}");
     }
 }
+
+fn ticket_path(name: &str) -> std::path::PathBuf {
+    std::env::temp_dir().join(format!("eptr2-rs-test-{}-{name}", std::process::id()))
+}
+
+fn unix_now() -> u64 {
+    std::time::SystemTime::now()
+        .duration_since(std::time::UNIX_EPOCH)
+        .unwrap()
+        .as_secs()
+}
+
+#[test]
+fn ticket_file_is_reused_only_when_fresh_and_ours() {
+    let t = unix_now();
+    for (name, content, reused) in [
+        ("fresh", format!("me@example.com\nTGT-1\n{t}\n{t}\n"), true),
+        (
+            "other-account",
+            format!("you@example.com\nTGT-1\n{t}\n{t}\n"),
+            false,
+        ),
+        (
+            "old-login",
+            format!("me@example.com\nTGT-1\n{}\n{t}\n", t - 2 * 3600),
+            false,
+        ),
+        (
+            "idle",
+            format!("me@example.com\nTGT-1\n{t}\n{}\n", t - 91 * 60),
+            false,
+        ),
+        ("garbage", "x".to_string(), false),
+    ] {
+        let path = ticket_path(name);
+        std::fs::write(&path, content).unwrap();
+        let c = eptr2::Client::builder()
+            .credentials("me@example.com", "pw")
+            .ticket_file(&path)
+            .build()
+            .unwrap();
+        let dbg = format!("{c:?}");
+        assert_eq!(dbg.contains("logged_in: true"), reused, "{name}: {dbg}");
+        assert!(!dbg.contains("TGT-1"), "{dbg}");
+        std::fs::remove_file(&path).unwrap();
+    }
+}
+
+#[test]
+fn call_range_checks_dates_before_network() {
+    let c = eptr2::Client::builder()
+        .credentials("u", "p")
+        .build()
+        .unwrap();
+    let p = Params::new()
+        .set("start_date", "2026-03-02")
+        .set("end_date", "2026-03-01");
+    assert!(matches!(
+        c.call_range("mcp", &p, eptr2::Chunk::Month),
+        Err(Error::InvalidParam { .. })
+    ));
+    let p = Params::new().set("start_date", "2026-03-01");
+    assert!(matches!(
+        c.call_range("mcp", &p, eptr2::Chunk::Month),
+        Err(Error::MissingParam { .. })
+    ));
+}

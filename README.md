@@ -72,6 +72,30 @@ Parameters are checked before any request: an unknown parameter (for example a m
 as `YYYY-MM-DD` or a value outside a parameter's allowed values is an error. `Client::request`
 shows the request a call would send, without network.
 
+### Long ranges and parallel requests
+
+```rust
+use eptr2::{Chunk, Params};
+
+let eptr = eptr2::Client::builder().max_parallel(6).build()?;
+// rt-gen accepts at most 3 months per request; a year as 12 monthly requests, 6 at a time
+let year = eptr.call_range("rt-gen", &Params::new()
+    .set("start_date", "2025-01-01")
+    .set("end_date", "2025-12-31"), Chunk::Month)?;
+```
+
+`call_range` returns the records of all chunks in date order. `call_many` sends any list of
+parameter sets in parallel.
+
+### Keeping the ticket between runs
+
+```rust
+let eptr = eptr2::Client::builder().ticket_file(".eptr2-rs-tgt").build()?;
+```
+
+A new process then skips the login (most of a second) while the ticket is fresh. Keep the file
+out of version control.
+
 ### Test environment
 
 ```rust

@@ -39,7 +39,7 @@ pub enum Error {
 
     /// A network or transport error.
     #[error(transparent)]
-    Transport(#[from] reqwest::Error),
+    Transport(#[from] ureq::Error),
 
     /// The response was not JSON.
     #[error("response is not JSON: {0}")]

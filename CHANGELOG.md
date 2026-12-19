@@ -1,5 +1,24 @@
 # Changelog
 
+## Unreleased
+
+Speed-ups (not published to crates.io yet).
+
+- `Client::call_range(key, &params, Chunk::Month | Chunk::Days(n))` splits `start_date`..`end_date`
+  into chunks, sends them in parallel and returns the records in date order. EPİAŞ also refuses
+  long ranges for some calls (`rt-gen`: at most 3 months), which this handles. Measured: a year of
+  `rt-gen` in 5.5 s with 6 requests at a time, against 22 s one by one; a quarter in 3.0 s against
+  8.9 s as one request.
+- `Client::call_many(key, &[Params])` and `Client::send_many(&[Request])`: several requests in
+  parallel, answers in order. `ClientBuilder::max_parallel(n)` (default 4).
+- `ClientBuilder::ticket_file(path)` keeps the ticket between runs: a new process skips the login
+  while the ticket is fresh (269 ms against 773 ms for the first call). Off by default.
+- HTTP client: `ureq` instead of `reqwest` (39 crates in the dependency tree instead of 141, no
+  tokio runtime, so the client also works when called from async code). TLS still verifies with
+  the operating system's certificate store. `Error::Transport` now wraps `ureq::Error`.
+- Responses are parsed from bytes; `search` folds each call's text once (about 4 µs per search
+  instead of 600 µs).
+
 ## 0.1.0 (2026-12-19)
 
 First version.
