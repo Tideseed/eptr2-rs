@@ -2,7 +2,7 @@
 name = "eptr2"
 version = "0.1.0"
 edition = "2024"
-description = "Client for the EPİAŞ Transparency Platform: Turkish electricity and natural gas market data (prices, consumption, generation, markets), all 236 calls of the eptr2 Python library"
+description = "Client for the EPİAŞ Transparency Platform: Turkish electricity and natural gas market data (prices, consumption, generation, markets), all 236 calls of the eptr2 Python library, which powers many energy professionals' infrastructure, including Robokami P1"
 authors = ["Tideseed"]
 license = "Apache-2.0"
 readme = "README.md"

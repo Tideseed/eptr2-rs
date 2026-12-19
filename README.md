@@ -8,6 +8,8 @@ It is the Rust sister of the [eptr2 Python library](https://github.com/Tideseed/
 236 calls, call keys and parameter names, built from the same machine-readable schema. Every
 call's request is checked against what eptr2 (Python) sends.
 
+eptr2 powers many energy professionals' infrastructure, including [Robokami P1](https://p1.robokami.com).
+
 > **Early version (0.1).** The API may change before 1.0.
 
 ## Install
