@@ -390,9 +390,12 @@ impl Client {
             .header("Accept", "text/plain")
             .send_form([("username", user.as_str()), ("password", pass.as_str())])?;
         let status = res.status().as_u16();
-        let body = res.body_mut().read_to_string()?;
         if status != 200 && status != 201 {
-            return Err(Error::Login { status, body });
+            return Err(Error::Login { status });
+        }
+        let body = res.body_mut().read_to_string()?;
+        if !body.trim_start().starts_with("TGT-") {
+            return Err(Error::Login { status });
         }
         let t = now();
         let ticket = Ticket {
@@ -532,5 +535,48 @@ impl std::fmt::Debug for Client {
             .field("ticket_file", &self.ticket_file)
             .field("max_parallel", &self.max_parallel)
             .finish()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::io::{Read, Write};
+    use std::net::TcpListener;
+
+    /// The login service's answer can repeat the password, so no error shows it.
+    #[test]
+    fn login_errors_hide_the_answer() {
+        for status in ["500 Internal Server Error", "401 Unauthorized", "200 OK"] {
+            let server = TcpListener::bind("127.0.0.1:0").unwrap();
+            let url = format!("http://{}/tickets", server.local_addr().unwrap());
+            let answering = std::thread::spawn(move || {
+                let (mut s, _) = server.accept().unwrap();
+                let mut got = Vec::new();
+                let mut buf = [0; 1024];
+                while !got.windows(7).any(|w| w == b"hunter2") {
+                    match s.read(&mut buf).unwrap() {
+                        0 => break,
+                        n => got.extend_from_slice(&buf[..n]),
+                    }
+                }
+                let body = "cannot cast [password=hunter2]";
+                write!(
+                    s,
+                    "HTTP/1.1 {status}\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}",
+                    body.len()
+                )
+                .unwrap();
+            });
+            let mut client = Client::builder()
+                .credentials("me@example.com", "hunter2")
+                .build()
+                .unwrap();
+            client.auth_url = url;
+            let e = client.login(&mut None).unwrap_err();
+            answering.join().unwrap();
+            assert!(matches!(e, Error::Login { .. }), "{status}: {e:?}");
+            assert!(!format!("{e} {e:?}").contains("hunter2"), "{status}");
+        }
     }
 }

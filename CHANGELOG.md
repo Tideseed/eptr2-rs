@@ -16,6 +16,8 @@ Speed-ups (not published to crates.io yet).
 - HTTP client: `ureq` instead of `reqwest` (39 crates in the dependency tree instead of 141, no
   tokio runtime, so the client also works when called from async code). TLS still verifies with
   the operating system's certificate store. `Error::Transport` now wraps `ureq::Error`.
+- `Error::Login` no longer carries the login service's answer: EPİAŞ's test login has repeated the
+  password in an error. A login answer without a ticket is now an error too.
 - Responses are parsed from bytes; `search` folds each call's text once (about 4 µs per search
   instead of 600 µs).
 

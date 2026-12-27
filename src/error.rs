@@ -29,9 +29,12 @@ pub enum Error {
     )]
     MissingCredentials,
 
-    /// The login service refused the credentials or failed.
-    #[error("login failed with status {status}: {body}")]
-    Login { status: u16, body: String },
+    /// The login service refused the credentials, failed, or answered without a ticket. Its answer
+    /// is left out on purpose: EPİAŞ's test login has repeated the password in an error.
+    #[error(
+        "login failed with status {status} (the answer is not shown: it can contain the password)"
+    )]
+    Login { status: u16 },
 
     /// The Transparency Platform answered with an error status.
     #[error("request failed with status {status}: {body}")]
