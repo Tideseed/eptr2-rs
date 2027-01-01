@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 (unreleased)
+## 0.2.0 (2027-01-01)
 
 **Per-organization data: do not use 0.1.0.** Since 2027-01-01 EPİAŞ ignores `org_id` in
 `dam-clearing`, `idm-qty`, `bi-long` and `bi-short` and answers with the whole market's figures,
