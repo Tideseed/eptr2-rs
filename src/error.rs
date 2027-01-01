@@ -23,6 +23,12 @@ pub enum Error {
     #[error("parameter '{param}': {reason}")]
     InvalidParam { param: String, reason: String },
 
+    /// EPİAŞ no longer serves this request: the call is gone, or it ignores a given parameter and
+    /// returns the whole market's data. Not sent unless
+    /// [`ClientBuilder::allow_discontinued`](crate::ClientBuilder::allow_discontinued) is set.
+    #[error("{notice}")]
+    Discontinued { key: String, notice: String },
+
     /// Credentials were not given and not found in the environment.
     #[error(
         "credentials missing: set EPTR_USERNAME and EPTR_PASSWORD or pass them to ClientBuilder"

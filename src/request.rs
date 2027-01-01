@@ -188,6 +188,9 @@ fn unknown_call(key: &str) -> Error {
 }
 
 /// Builds the request for a call, the way eptr2 (Python) does, against `base_url`.
+///
+/// It does not check whether EPİAŞ still serves the request; [`Client::request`](crate::Client::request)
+/// and the calls do (see [`discontinued`]).
 pub fn build_request(key: &str, params: &Params, base_url: &str) -> Result<Request> {
     let s = schema::schema();
     let key = schema::resolve(key);
@@ -253,4 +256,23 @@ pub fn build_request(key: &str, params: &Params, base_url: &str) -> Result<Reque
             Method::Post => Some(body),
         },
     })
+}
+
+/// Why EPİAŞ no longer serves this request, or `None` if it does (or if the call is unknown).
+///
+/// ```
+/// use eptr2::{Params, discontinued};
+/// let day = Params::new().set("start_date", "2026-12-01").set("end_date", "2026-12-01");
+/// assert!(discontinued("idm-qty", &day).is_none());
+/// assert!(discontinued("idm-qty", &day.set("org_id", 123)).is_some());
+/// ```
+pub fn discontinued(key: &str, params: &Params) -> Option<&'static str> {
+    let gone = schema::describe(key)?.discontinued.as_ref()?;
+    let applies = match &gone.when_params {
+        None => true,
+        Some(names) => names
+            .iter()
+            .any(|n| params.get(n).is_some_and(|v| !v.is_null())),
+    };
+    applies.then_some(gone.notice.as_str())
 }

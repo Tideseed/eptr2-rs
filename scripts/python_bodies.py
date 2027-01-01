@@ -24,7 +24,7 @@ eptr = EPTR2.__new__(EPTR2)
 eptr.__dict__.update(custom_aliases={}, path_map_keys=get_path_map(just_call_keys=True),
     root_phrase="https://seffaflik.epias.com.tr", ssl_verify=True, is_test=False, tgt="T",
     tgt_exp=9e9, recycle_tgt=False, postprocess=False, get_raw_response=False,
-    transparency_warnings=False)
+    transparency_warnings=False, allow_discontinued=True)
 eptr.check_renew_tgt = lambda **k: None
 
 def value(name):

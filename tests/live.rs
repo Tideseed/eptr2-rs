@@ -17,7 +17,7 @@ fn live_generic_call_and_get() {
         .set("start_date", "2024-07-29")
         .set("end_date", "2024-07-29");
     assert_eq!(eptr2::items(&eptr.call("rt-cons", &p).unwrap()).len(), 24);
-    assert!(!eptr2::items(&eptr.call("basin-list", &eptr2::Params::new()).unwrap()).is_empty());
+    assert!(!eptr2::items(&eptr.call("province-list", &eptr2::Params::new()).unwrap()).is_empty());
 }
 
 #[test]
@@ -57,4 +57,22 @@ fn live_ticket_file_skips_login() {
     assert!(format!("{b:?}").contains("logged_in: true"));
     b.call("mcp", &p).unwrap();
     std::fs::remove_file(&path).unwrap();
+}
+
+#[test]
+#[ignore]
+fn live_new_calls_of_2027() {
+    let eptr = eptr2::Client::from_env().unwrap();
+    let p = eptr2::Params::new()
+        .set("start_date", "2026-12-20")
+        .set("end_date", "2026-12-20");
+    assert_eq!(eptr2::items(&eptr.call("kgtp", &p).unwrap()).len(), 24);
+    assert_eq!(
+        eptr2::items(&eptr.call("bi-public-private", &p).unwrap()).len(),
+        24
+    );
+    let dams = eptr
+        .call("dams-active-water", &eptr2::Params::new())
+        .unwrap();
+    assert!(dams["activeWaterAmount"].is_number());
 }

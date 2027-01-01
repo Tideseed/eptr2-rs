@@ -1,7 +1,7 @@
 //! # eptr2
 //!
 //! A Rust client for the [EPİAŞ Transparency Platform](https://seffaflik.epias.com.tr/):
-//! Turkish electricity and natural gas market data. It covers the same 236 calls as the
+//! Turkish electricity and natural gas market data. It covers the same 246 calls as the
 //! [eptr2 Python library](https://github.com/Tideseed/eptr2) and builds its requests from the
 //! same machine-readable schema, embedded in the crate.
 //!
@@ -24,10 +24,13 @@
 //! # Ok::<(), eptr2::Error>(())
 //! ```
 //!
+//! EPİAŞ stopped serving some data on 2027-01-01. Those requests return
+//! [`Error::Discontinued`] and are not sent; see [`ClientBuilder::allow_discontinued`].
+//!
 //! Discovery needs no credentials:
 //!
 //! ```
-//! assert_eq!(eptr2::list_calls().len(), 236);
+//! assert_eq!(eptr2::list_calls().len(), 246);
 //! assert!(eptr2::search("imbalance").contains(&"mcp-smp-imb"));
 //! let mcp = eptr2::describe("ptf").unwrap(); // aliases resolve
 //! assert_eq!(mcp.required_params, ["start_date", "end_date"]);
@@ -42,7 +45,7 @@ pub mod schema;
 pub use client::{Client, ClientBuilder};
 pub use error::{Error, Result};
 pub use range::{Chunk, split_dates};
-pub use request::{Method, Params, Request, build_request};
+pub use request::{Method, Params, Request, build_request, discontinued};
 pub use schema::{describe, list_calls, search};
 
 use serde_json::Value;

@@ -71,6 +71,24 @@ pub struct RequestSpec {
     pub body_extras: Map<String, Value>,
 }
 
+/// Why and when EPİAŞ no longer serves a call.
+#[derive(Debug, Clone, Deserialize)]
+pub struct Discontinued {
+    /// The day it stopped (YYYY-MM-DD).
+    pub since: String,
+    /// `removed` (the call is gone) or `ignored` (the parameters in `when_params` are ignored
+    /// and unfiltered data is returned).
+    pub effect: String,
+    /// Only requests with one of these parameters are affected; `None` means every request.
+    #[serde(default)]
+    pub when_params: Option<Vec<String>>,
+    /// What to use instead, if there is something.
+    #[serde(default)]
+    pub alternative: Option<String>,
+    /// The explanation, with the alternative.
+    pub notice: String,
+}
+
 /// One call (endpoint).
 #[derive(Debug, Clone, Deserialize)]
 pub struct Endpoint {
@@ -88,6 +106,9 @@ pub struct Endpoint {
     /// Set for calls affected by the 2027 change of the Transparency list.
     #[serde(default)]
     pub publication_change: Option<Value>,
+    /// Set for calls EPİAŞ no longer serves, wholly or with some parameters.
+    #[serde(default)]
+    pub discontinued: Option<Discontinued>,
 }
 
 #[derive(Debug, Clone, Deserialize)]
