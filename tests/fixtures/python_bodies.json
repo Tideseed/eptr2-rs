@@ -175,6 +175,32 @@
   {
    "body": {
     "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "bi-public-private",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "bi-public-private",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
     "organizationId": 7,
     "startDate": "2026-01-05T00:00:00+03:00"
    },
@@ -778,6 +804,20 @@
    "params": {}
   },
   {
+   "body": {},
+   "case": "all",
+   "key": "dams-active-water",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-active-water",
+   "method": "GET",
+   "params": {}
+  },
+  {
    "body": {
     "basinName": "abc",
     "damName": "abc"
@@ -875,6 +915,20 @@
    "case": "required",
    "key": "dams-volume-minmax",
    "method": "POST",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "all",
+   "key": "dams-water-energy",
+   "method": "GET",
+   "params": {}
+  },
+  {
+   "body": {},
+   "case": "required",
+   "key": "dams-water-energy",
+   "method": "GET",
    "params": {}
   },
   {
@@ -1327,6 +1381,64 @@
   },
   {
    "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "powerPlantId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "hydro-installed-capacity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "pp_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "hydro-installed-capacity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "hydro-installed-capacity-pp-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "hydro-installed-capacity-pp-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
     "endDate": "2026-01-05T00:00:00+03:00",
     "startDate": "2026-01-05T00:00:00+03:00"
    },
@@ -1695,6 +1807,32 @@
   },
   {
    "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "installed-capacity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "installed-capacity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
     "startDate": "2026-01-05T00:00:00+03:00"
    },
    "case": "all",
@@ -1803,6 +1941,54 @@
    },
    "case": "required",
    "key": "iskk",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00",
+    "uevcbId": 7
+   },
+   "case": "all",
+   "key": "kgtp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "region": "abc",
+    "start_date": "2026-01-05",
+    "uevcb_id": 7
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "abc",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "kgtp",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "region": "abc",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "region": "TR1",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "defaults",
+   "key": "kgtp",
    "method": "POST",
    "params": {
     "end_date": "2026-01-06",
@@ -2633,6 +2819,32 @@
    },
    "case": "required",
    "key": "ng-daily-trade-volume",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "ng-domestic-consumption",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "ng-domestic-consumption",
    "method": "POST",
    "params": {
     "end_date": "2026-01-06",
@@ -5050,6 +5262,60 @@
   {
    "body": {
     "endDate": "2026-01-06T00:00:00+03:00",
+    "organizationId": 7,
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "storage-capacity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "org_id": 7,
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "storage-capacity",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "all",
+   "key": "storage-org-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
+    "startDate": "2026-01-05T00:00:00+03:00"
+   },
+   "case": "required",
+   "key": "storage-org-list",
+   "method": "POST",
+   "params": {
+    "end_date": "2026-01-06",
+    "start_date": "2026-01-05"
+   }
+  },
+  {
+   "body": {
+    "endDate": "2026-01-06T00:00:00+03:00",
     "startDate": "2026-01-05T00:00:00+03:00"
    },
    "case": "all",
@@ -5950,5 +6216,5 @@
    }
   }
  ],
- "eptr2_version": "1.4.3"
+ "eptr2_version": "1.5.0"
 }

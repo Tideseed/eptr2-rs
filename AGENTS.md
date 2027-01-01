@@ -6,7 +6,7 @@ Turkish abbreviations, parameters); this crate uses the same keys and parameter 
 
 ## Layout
 
-- `schema/eptr2_api_schema.json`: the eptr2 schema (format 2.1), embedded with `include_str!`.
+- `schema/eptr2_api_schema.json`: the eptr2 schema (format 2.2), embedded with `include_str!`.
   Single source of truth: calls, parameters, EPİAŞ field names, fixed parameters, body extras.
 - `src/schema.rs`: schema types and discovery (`list_calls`, `search`, `describe`, `resolve`).
 - `src/request.rs`: `Params`, `build_request` (no network): value encoding, defaults, checks.
@@ -23,6 +23,8 @@ Turkish abbreviations, parameters); this crate uses the same keys and parameter 
 - Request behaviour follows eptr2 (Python), with deliberate differences: unknown parameters are
   errors (eptr2 warns by default) and a missing required parameter without a default is an error
   (eptr2 sends null). Values outside a parameter's `enum` are errors in both.
+- Requests with a `discontinued` entry are refused in `Client::request` and the calls, not in `build_request`, which the
+  parity test runs for every call. The override is `ClientBuilder::allow_discontinued` only (no environment variable).
 - Live tests are `#[ignore]` and read `EPTR_USERNAME` / `EPTR_PASSWORD`: `cargo test -- --ignored`.
 - Never commit credentials or tokens. Publishing to crates.io is permanent: maintainers only.
 

@@ -179,3 +179,40 @@ fn call_range_checks_dates_before_network() {
         Err(Error::MissingParam { .. })
     ));
 }
+
+#[test]
+fn discontinued_requests_are_refused() {
+    let c = eptr2::Client::builder().build().unwrap();
+    let forced = eptr2::Client::builder()
+        .allow_discontinued(true)
+        .build()
+        .unwrap();
+    // EPİAŞ ignores org_id and returns the whole market's figures.
+    for key in ["dam-clearing", "idm-qty", "bi-long", "bi-short"] {
+        assert!(c.request(key, &day()).is_ok(), "{key}");
+        assert!(c.request(key, &day().set("org_id", json!(null))).is_ok());
+        let org = day().set("org_id", 1);
+        let err = c.request(key, &org).unwrap_err();
+        assert!(
+            matches!(err, Error::Discontinued { key: ref k, .. } if k == key),
+            "{err}"
+        );
+        assert!(err.to_string().contains("whole market"), "{err}");
+        assert!(forced.request(key, &org).is_ok());
+        // Nothing is sent: without credentials a login would be a different error.
+        assert!(matches!(c.call(key, &org), Err(Error::Discontinued { .. })));
+        assert!(matches!(
+            c.call_range(key, &org, eptr2::Chunk::Month),
+            Err(Error::Discontinued { .. })
+        ));
+    }
+    let removed = eptr2::list_calls()
+        .into_iter()
+        .filter(|k| eptr2::discontinued(k, &Params::new()).is_some())
+        .count();
+    assert_eq!(removed, 28);
+    assert!(matches!(
+        c.request("basin-list", &Params::new()),
+        Err(Error::Discontinued { .. })
+    ));
+}

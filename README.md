@@ -5,12 +5,12 @@ electricity and natural gas market data (prices, consumption, generation, day-ah
 balancing markets, bilateral contracts, natural gas).
 
 It is the Rust sister of the [eptr2 Python library](https://github.com/Tideseed/eptr2): the same
-236 calls, call keys and parameter names, built from the same machine-readable schema. Every
+246 calls, call keys and parameter names, built from the same machine-readable schema. Every
 call's request is checked against what eptr2 (Python) sends.
 
 eptr2 powers many energy professionals' infrastructure, including [Robokami P1](https://p1.robokami.com).
 
-> **Early version (0.1).** The API may change before 1.0.
+> **Early version (0.2).** The API may change before 1.0.
 
 ## Install
 
@@ -58,7 +58,7 @@ Helpers: `mcp`, `smp`, `rt_cons`, `rt_gen`, `load_plan`.
 ### Finding calls (no credentials needed)
 
 ```rust
-let keys = eptr2::list_calls();              // all 236 call keys
+let keys = eptr2::list_calls();              // all 246 call keys
 let found = eptr2::search("dengesizlik");    // English or Turkish
 let mcp = eptr2::describe("ptf").unwrap();   // aliases resolve: ptf -> mcp
 println!("{}: {:?}", mcp.title.en, mcp.required_params);
@@ -73,6 +73,16 @@ Parameters are checked before any request: an unknown parameter (for example a m
 `ppID` that would otherwise widen the query), a missing required parameter, a day not written
 as `YYYY-MM-DD` or a value outside a parameter's allowed values is an error. `Client::request`
 shows the request a call would send, without network.
+
+### Data EPİAŞ stopped serving on 2027-01-01
+
+EPİAŞ removed 28 calls (`mms`, outages, dams and others) and ignores `org_id` in `dam-clearing`,
+`idm-qty`, `bi-long` and `bi-short`: it answers with the whole market's figures, also for past
+dates. These requests return `Error::Discontinued`, with the alternative if there is one, and are
+not sent. `eptr2::discontinued(key, &params)` checks one without a client;
+`ClientBuilder::allow_discontinued(true)` sends them anyway.
+
+**Version 0.1.0 does not stop them: it returns market totals as if they were the organization's.**
 
 ### Long ranges and parallel requests
 

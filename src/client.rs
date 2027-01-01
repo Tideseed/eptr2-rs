@@ -9,7 +9,7 @@ use serde_json::Value;
 
 use crate::error::{Error, Result};
 use crate::range::{Chunk, split_dates};
-use crate::request::{Method, Params, Request, build_request};
+use crate::request::{Method, Params, Request, build_request, discontinued};
 use crate::schema;
 
 /// eptr2 logs in again this long after a login ...
@@ -54,6 +54,7 @@ pub struct ClientBuilder {
     timeout: Duration,
     ticket_file: Option<PathBuf>,
     max_parallel: usize,
+    allow_discontinued: bool,
 }
 
 impl Default for ClientBuilder {
@@ -68,6 +69,7 @@ impl Default for ClientBuilder {
             timeout: Duration::from_secs(60),
             ticket_file: None,
             max_parallel: 4,
+            allow_discontinued: false,
         }
     }
 }
@@ -126,6 +128,15 @@ impl ClientBuilder {
         self
     }
 
+    /// Send requests EPİAŞ no longer serves instead of returning [`Error::Discontinued`]
+    /// (default `false`). Since 2027-01-01 EPİAŞ answers 404 for 28 calls, and ignores `org_id`
+    /// in `dam-clearing`, `idm-qty`, `bi-long` and `bi-short`: it returns the whole market's
+    /// figures, also for past dates.
+    pub fn allow_discontinued(mut self, yes: bool) -> Self {
+        self.allow_discontinued = yes;
+        self
+    }
+
     /// Builds the client. Credentials not given are read from `EPTR_USERNAME` and
     /// `EPTR_PASSWORD`; they are only needed for data calls, not to build requests.
     pub fn build(self) -> Result<Client> {
@@ -174,6 +185,7 @@ impl ClientBuilder {
             ticket: Mutex::new(None),
             ticket_file: self.ticket_file,
             max_parallel: self.max_parallel,
+            allow_discontinued: self.allow_discontinued,
         };
         if let Some(t) = client.load_ticket() {
             *client.ticket.lock().unwrap() = Some(t);
@@ -203,6 +215,7 @@ pub struct Client {
     ticket: Mutex<Option<Ticket>>,
     ticket_file: Option<PathBuf>,
     max_parallel: usize,
+    allow_discontinued: bool,
 }
 
 impl Client {
@@ -220,13 +233,25 @@ impl Client {
         &self.base_url
     }
 
-    /// The request a call would send, without network or login.
+    /// The request a call would send, without network or login. [`Error::Discontinued`] if EPİAŞ
+    /// no longer serves it.
     pub fn request(&self, key: &str, params: &Params) -> Result<Request> {
-        build_request(key, params, &self.base_url)
+        let req = build_request(key, params, &self.base_url)?;
+        if !self.allow_discontinued
+            && let Some(notice) = discontinued(&req.key, params)
+        {
+            return Err(Error::Discontinued {
+                key: req.key,
+                notice: notice.to_string(),
+            });
+        }
+        Ok(req)
     }
 
     /// Calls `key` (a call key or alias, see [`crate::list_calls`]) and returns the JSON response.
-    /// Records are usually under `items`; [`crate::items`] finds them.
+    /// Records are usually under `items`; [`crate::items`] finds them. A few calls
+    /// (`dams-active-water`) answer with one object, which is the record. An answer without
+    /// content (HTTP 204, no data yet) is `{}`.
     pub fn call(&self, key: &str, params: &Params) -> Result<Value> {
         let req = self.request(key, params)?;
         self.send(&req)
@@ -347,6 +372,10 @@ impl Client {
         let status = res.status().as_u16();
         // No size cap: a long range of some calls is larger than ureq's default 10 MB.
         let bytes = res.body_mut().with_config().read_to_vec()?;
+        if status == 204 {
+            self.touch_ticket();
+            return Ok(Value::Object(serde_json::Map::new()));
+        }
         if status != 200 && status != 201 {
             return Err(Error::Http {
                 status,
@@ -390,9 +419,12 @@ impl Client {
             .header("Accept", "text/plain")
             .send_form([("username", user.as_str()), ("password", pass.as_str())])?;
         let status = res.status().as_u16();
-        let body = res.body_mut().read_to_string()?;
         if status != 200 && status != 201 {
-            return Err(Error::Login { status, body });
+            return Err(Error::Login { status });
+        }
+        let body = res.body_mut().read_to_string()?;
+        if !body.trim_start().starts_with("TGT-") {
+            return Err(Error::Login { status });
         }
         let t = now();
         let ticket = Ticket {
@@ -516,6 +548,7 @@ impl std::fmt::Debug for ClientBuilder {
             .field("timeout", &self.timeout)
             .field("ticket_file", &self.ticket_file)
             .field("max_parallel", &self.max_parallel)
+            .field("allow_discontinued", &self.allow_discontinued)
             .finish()
     }
 }
@@ -531,6 +564,75 @@ impl std::fmt::Debug for Client {
             .field("logged_in", &logged_in)
             .field("ticket_file", &self.ticket_file)
             .field("max_parallel", &self.max_parallel)
+            .field("allow_discontinued", &self.allow_discontinued)
             .finish()
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::io::{Read, Write};
+    use std::net::TcpListener;
+
+    /// The login service's answer can repeat the password, so no error shows it.
+    #[test]
+    fn login_errors_hide_the_answer() {
+        for status in ["500 Internal Server Error", "401 Unauthorized", "200 OK"] {
+            let server = TcpListener::bind("127.0.0.1:0").unwrap();
+            let url = format!("http://{}/tickets", server.local_addr().unwrap());
+            let answering = std::thread::spawn(move || {
+                let (mut s, _) = server.accept().unwrap();
+                let mut got = Vec::new();
+                let mut buf = [0; 1024];
+                while !got.windows(7).any(|w| w == b"hunter2") {
+                    match s.read(&mut buf).unwrap() {
+                        0 => break,
+                        n => got.extend_from_slice(&buf[..n]),
+                    }
+                }
+                let body = "cannot cast [password=hunter2]";
+                write!(
+                    s,
+                    "HTTP/1.1 {status}\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{body}",
+                    body.len()
+                )
+                .unwrap();
+            });
+            let mut client = Client::builder()
+                .credentials("me@example.com", "hunter2")
+                .build()
+                .unwrap();
+            client.auth_url = url;
+            let e = client.login(&mut None).unwrap_err();
+            answering.join().unwrap();
+            assert!(matches!(e, Error::Login { .. }), "{status}: {e:?}");
+            assert!(!format!("{e} {e:?}").contains("hunter2"), "{status}");
+        }
+    }
+
+    /// EPİAŞ answers 204 without a body when it has no data yet.
+    #[test]
+    fn no_content_is_an_empty_object() {
+        let server = TcpListener::bind("127.0.0.1:0").unwrap();
+        let base = format!("http://{}", server.local_addr().unwrap());
+        let answering = std::thread::spawn(move || {
+            let (mut s, _) = server.accept().unwrap();
+            let mut got = Vec::new();
+            let mut buf = [0; 1024];
+            while !got.windows(4).any(|w| w == b"\r\n\r\n") {
+                match s.read(&mut buf).unwrap() {
+                    0 => break,
+                    n => got.extend_from_slice(&buf[..n]),
+                }
+            }
+            write!(s, "HTTP/1.1 204 No Content\r\nConnection: close\r\n\r\n").unwrap();
+        });
+        let client = Client::builder().base_url(base).build().unwrap();
+        let req = client.request("dams-active-water", &Params::new()).unwrap();
+        let answer = client.send_once(&req, "TGT-x").unwrap();
+        answering.join().unwrap();
+        assert_eq!(answer, serde_json::json!({}));
+        assert!(crate::items(&answer).is_empty());
     }
 }
